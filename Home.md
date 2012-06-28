@@ -1,0 +1,1 @@
+Welcome to the wdpress69 wiki!
